@@ -73,18 +73,18 @@
       <section class="screen narrow" id="screen-difficulty" data-screen="difficulty">
         <div class="step-header">
           <span class="step-eyebrow" id="difficulty-category-label">Category</span>
-          <h2>Choose a difficulty</h2>
+          <h1>Choose a difficulty</h1>
         </div>
         <div class="choice-list" id="difficulty-list">
-          <button class="choice-card" data-difficulty="easy">
+          <button class="choice-card" type="button" data-difficulty="easy">
             <span class="choice-title">Easy</span>
             <span class="choice-desc">Warm up with the basics</span>
           </button>
-          <button class="choice-card" data-difficulty="medium">
+          <button class="choice-card" type="button" data-difficulty="medium">
             <span class="choice-title">Medium</span>
             <span class="choice-desc">A fair everyday challenge</span>
           </button>
-          <button class="choice-card" data-difficulty="hard">
+          <button class="choice-card" type="button" data-difficulty="hard">
             <span class="choice-title">Hard</span>
             <span class="choice-desc">Only for the confident</span>
           </button>
@@ -95,14 +95,14 @@
       <section class="screen narrow" id="screen-type" data-screen="type">
         <div class="step-header">
           <span class="step-eyebrow" id="type-category-label">Category · Difficulty</span>
-          <h2>Choose a question type</h2>
+          <h1>Choose a question type</h1>
         </div>
         <div class="choice-list" id="type-list">
-          <button class="choice-card" data-type="multiple">
+          <button class="choice-card" type="button" data-type="multiple">
             <span class="choice-title">Multiple Choice</span>
             <span class="choice-desc">Pick the right answer from 4 options</span>
           </button>
-          <button class="choice-card" data-type="boolean">
+          <button class="choice-card" type="button" data-type="boolean">
             <span class="choice-title">True or False</span>
             <span class="choice-desc">Quick calls, no options to weigh</span>
           </button>
@@ -111,6 +111,7 @@
 
       <!-- SCREEN 4: Quiz -->
       <section class="screen narrow" id="screen-quiz" data-screen="quiz">
+        <h1 class="sr-only">Quiz in progress</h1>
         <div class="quiz-topbar">
           <div class="quiz-progress">
             <span id="quiz-progress-label">Question 1 of 10</span>
@@ -139,11 +140,12 @@
           <div class="learn-more-body" id="learn-more-body"></div>
         </div>
 
-        <button class="btn btn-primary btn-block" id="next-question-btn" hidden>Next Question</button>
+        <button class="btn btn-primary btn-block" type="button" id="next-question-btn" hidden>Next Question</button>
       </section>
 
       <!-- SCREEN 5: Loading -->
       <section class="screen narrow" id="screen-loading" data-screen="loading">
+        <h1 class="sr-only">Loading your quiz</h1>
         <div class="loading-wrap">
           <div class="spinner" aria-hidden="true"></div>
           <p id="loading-text">Fetching your quiz…</p>
@@ -152,6 +154,7 @@
 
       <!-- SCREEN 6: Results -->
       <section class="screen narrow" id="screen-results" data-screen="results">
+        <h1 class="sr-only">Your quiz results</h1>
         <div class="results-head">
           <div class="score-ring-wrap">
             <svg class="score-ring" width="140" height="140" viewBox="0 0 140 140">
@@ -183,8 +186,8 @@
         </div>
 
         <div class="results-actions">
-          <button class="btn btn-primary btn-block" id="retake-btn">Retake This Quiz</button>
-          <button class="btn btn-secondary btn-block" id="new-quiz-btn">Try a New Quiz</button>
+          <button class="btn btn-primary btn-block" type="button" id="retake-btn">Retake This Quiz</button>
+          <button class="btn btn-secondary btn-block" type="button" id="new-quiz-btn">Try a New Quiz</button>
         </div>
       </section>
 
@@ -192,7 +195,7 @@
       <section class="screen narrow" id="screen-history" data-screen="history">
         <div class="step-header">
           <span class="step-eyebrow">Your progress</span>
-          <h2>Quiz History</h2>
+          <h1>Quiz History</h1>
         </div>
 
         <div class="history-list" id="history-list"></div>

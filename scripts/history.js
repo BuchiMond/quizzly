@@ -21,7 +21,7 @@ export function renderHistoryScreen(refs) {
 
   history.forEach((item) => {
     const percent = item.total > 0 ? Math.round((item.correct / item.total) * 100) : 0;
-    const scoreColor = percent >= 50 ? '#C98F0C' : '#D94848';
+    const scoreClass = percent >= 50 ? 'history-score-good' : 'history-score-bad';
 
     const el = document.createElement('div');
     el.className = 'history-item';
@@ -31,7 +31,7 @@ export function renderHistoryScreen(refs) {
         <div class="history-title">${escapeHtml(item.categoryName)} · ${capitalize(item.difficulty)}</div>
         <div class="history-meta">${formatShortDate(item.date)} · ${item.correct}/${item.total} correct · ${formatTime(item.timeTakenSeconds)}</div>
       </div>
-      <div class="history-score" style="color:${scoreColor}">${percent}%</div>
+      <div class="history-score ${scoreClass}">${percent}%</div>
     `;
     refs.list.appendChild(el);
   });

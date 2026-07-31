@@ -226,7 +226,7 @@
   background: var(--surface);
   border: 1.5px solid var(--border);
   border-radius: var(--radius-md);
-  padding: 18px 18px;
+  padding: 18px;
   text-align: left;
   display: flex;
   flex-direction: column;
@@ -489,7 +489,7 @@
   margin-top: 16px;
   background: var(--purple-light);
   border-radius: var(--radius-md);
-  padding: 16px 16px;
+  padding: 16px;
   animation: screen-in 0.3s var(--ease);
 }
 
@@ -729,6 +729,14 @@
   flex-shrink: 0;
 }
 
+.history-score-good {
+  color: var(--yellow-dark);
+}
+
+.history-score-bad {
+  color: var(--coral-dark);
+}
+
 .empty-state {
   text-align: center;
   color: var(--ink-3);
@@ -790,7 +798,7 @@
 
 /* ---------- Small screens fine-tuning ---------- */
 
-@media (max-width: 360px) {
+@media (width <= 360px) {
   .category-grid {
     grid-template-columns: 1fr 1fr;
     gap: 10px;
@@ -803,7 +811,7 @@
 
 /* ---------- Larger screens: website-style two-column homepage ---------- */
 
-@media (min-width: 860px) {
+@media (width >= 860px) {
   .home-layout {
     grid-template-columns: minmax(0, 380px) 1fr;
     align-items: start;
@@ -825,7 +833,7 @@
   }
 
   .header-inner {
-    padding: 20px 20px;
+    padding: 20px;
   }
 
   main#app-root {

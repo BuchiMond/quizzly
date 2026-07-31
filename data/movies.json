@@ -1,0 +1,25 @@
+{
+  "category": "Movies",
+  "categoryId": 11,
+  "icon": "🎬",
+  "questions": [
+    { "id": "mov-e-mc-1", "difficulty": "easy", "type": "multiple", "question": "Which studio produces the Toy Story movies?", "options": ["DreamWorks", "Pixar", "Illumination", "Blue Sky Studios"], "answer": "Pixar" },
+    { "id": "mov-e-mc-2", "difficulty": "easy", "type": "multiple", "question": "In 'The Wizard of Oz', what color are Dorothy's slippers?", "options": ["Silver", "Gold", "Ruby", "Emerald"], "answer": "Ruby" },
+    { "id": "mov-e-mc-3", "difficulty": "easy", "type": "multiple", "question": "Who directed the movie 'Jaws'?", "options": ["George Lucas", "Steven Spielberg", "James Cameron", "Martin Scorsese"], "answer": "Steven Spielberg" },
+    { "id": "mov-e-mc-4", "difficulty": "easy", "type": "multiple", "question": "What is the name of the school Harry Potter attends?", "options": ["Hogwarts", "Beauxbatons", "Durmstrang", "Ilvermorny"], "answer": "Hogwarts" },
+    { "id": "mov-e-tf-1", "difficulty": "easy", "type": "boolean", "question": "'Titanic' was directed by James Cameron.", "answer": "True" },
+    { "id": "mov-e-tf-2", "difficulty": "easy", "type": "boolean", "question": "The movie 'Frozen' is set in a desert kingdom.", "answer": "False" },
+    { "id": "mov-m-mc-1", "difficulty": "medium", "type": "multiple", "question": "Which actor played the Joker in 'The Dark Knight' (2008)?", "options": ["Jared Leto", "Joaquin Phoenix", "Heath Ledger", "Jack Nicholson"], "answer": "Heath Ledger" },
+    { "id": "mov-m-mc-2", "difficulty": "medium", "type": "multiple", "question": "What is the highest-grossing film of all time (unadjusted for inflation) as of 2024?", "options": ["Avatar", "Avengers: Endgame", "Titanic", "Star Wars: The Force Awakens"], "answer": "Avatar" },
+    { "id": "mov-m-mc-3", "difficulty": "medium", "type": "multiple", "question": "In 'Inception', what object does Cobb use as his totem?", "options": ["A coin", "A ring", "A spinning top", "A chess piece"], "answer": "A spinning top" },
+    { "id": "mov-m-mc-4", "difficulty": "medium", "type": "multiple", "question": "Who composed the score for 'Star Wars'?", "options": ["Hans Zimmer", "John Williams", "Danny Elfman", "Alan Silvestri"], "answer": "John Williams" },
+    { "id": "mov-m-tf-1", "difficulty": "medium", "type": "boolean", "question": "'Parasite' was the first non-English-language film to win the Academy Award for Best Picture.", "answer": "True" },
+    { "id": "mov-m-tf-2", "difficulty": "medium", "type": "boolean", "question": "Pixar's 'Up' was the first animated film to open the Cannes Film Festival.", "answer": "True" },
+    { "id": "mov-h-mc-1", "difficulty": "hard", "type": "multiple", "question": "Who was the first actor to portray James Bond on the big screen?", "options": ["Roger Moore", "Sean Connery", "George Lazenby", "David Niven"], "answer": "Sean Connery" },
+    { "id": "mov-h-mc-2", "difficulty": "hard", "type": "multiple", "question": "Which film won the first-ever Academy Award for Best Picture?", "options": ["Wings", "Sunrise", "The Jazz Singer", "All Quiet on the Western Front"], "answer": "Wings" },
+    { "id": "mov-h-mc-3", "difficulty": "hard", "type": "multiple", "question": "Who directed the 1957 courtroom drama '12 Angry Men'?", "options": ["Billy Wilder", "Sidney Lumet", "Elia Kazan", "Stanley Kubrick"], "answer": "Sidney Lumet" },
+    { "id": "mov-h-mc-4", "difficulty": "hard", "type": "multiple", "question": "Which film studio's logo features a roaring lion named Leo?", "options": ["Warner Bros.", "Paramount", "MGM", "Universal"], "answer": "MGM" },
+    { "id": "mov-h-tf-1", "difficulty": "hard", "type": "boolean", "question": "'Citizen Kane' was directed by and starred Orson Welles.", "answer": "True" },
+    { "id": "mov-h-tf-2", "difficulty": "hard", "type": "boolean", "question": "The 1927 film 'Metropolis' was directed by Alfred Hitchcock.", "answer": "False" }
+  ]
+}

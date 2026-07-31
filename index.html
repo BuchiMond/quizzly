@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#6C5CE7">
+  <meta name="description"
+    content="Quizzly — test how much you really know. Pick a category, pick a difficulty, and find out.">
+
+  <title>Quizzly — Test What You Know</title>
+
+  <!-- Favicon: lightbulb + checkmark, matching the app icon in the proposal -->
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%236C5CE7'/><path d='M16 6a7 7 0 0 0-4 12.7V21a1.3 1.3 0 0 0 1.3 1.3h5.4A1.3 1.3 0 0 0 20 21v-2.3A7 7 0 0 0 16 6Z' fill='%23FFC93C'/><rect x='13.3' y='24' width='5.4' height='2' rx='1' fill='%23FFC93C'/><path d='M13 15.5l2 2 4-4.5' stroke='%236C5CE7' stroke-width='1.6' fill='none' stroke-linecap='round' stroke-linejoin='round'/></svg>">
+
+  <!-- Fonts: Poppins for headings/questions, Inter for body/options -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles/main.css">
+  <link rel="stylesheet" href="styles/components.css">
+</head>
+
+<body>
+
+  <div class="site-shell">
+
+    <!-- Header -->
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a href="#" class="brand" id="brand-link" aria-label="Quizzly home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 32 32"><path d="M16 6a7 7 0 0 0-4 12.7V21a1.3 1.3 0 0 0 1.3 1.3h5.4A1.3 1.3 0 0 0 20 21v-2.3A7 7 0 0 0 16 6Z" fill="#FFC93C"/><rect x="13.3" y="24" width="5.4" height="2" rx="1" fill="#FFC93C"/><path d="M13 15.5l2 2 4-4.5" stroke="#6C5CE7" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+          <span class="brand-name">Quizzly</span>
+        </a>
+
+        <nav class="site-nav" aria-label="Primary">
+          <button class="nav-back" id="back-btn" type="button" hidden>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Back
+          </button>
+          <a href="#" class="nav-link" id="nav-home-link">Home</a>
+          <a href="#" class="nav-link" id="history-nav-btn">History</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="app-root">
+      <div class="wrap">
+
+      <!-- SCREEN 1: Category selection (home) -->
+      <section class="screen active" id="screen-category" data-screen="category">
+        <div class="home-layout">
+          <div class="home-intro">
+            <p class="eyebrow">Quizzly</p>
+            <h1>How much do you <em>really</em> know?</h1>
+            <p class="hero-sub">Pick a topic and a difficulty, and find out — instantly. No account, no sign‑up, just take the quiz.</p>
+          </div>
+
+          <div class="home-categories">
+            <h2 class="section-label">Choose a category</h2>
+            <div class="category-grid" id="category-grid">
+              <!-- category cards injected by app.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCREEN 2: Difficulty selection -->
+      <section class="screen narrow" id="screen-difficulty" data-screen="difficulty">
+        <div class="step-header">
+          <span class="step-eyebrow" id="difficulty-category-label">Category</span>
+          <h2>Choose a difficulty</h2>
+        </div>
+        <div class="choice-list" id="difficulty-list">
+          <button class="choice-card" data-difficulty="easy">
+            <span class="choice-title">Easy</span>
+            <span class="choice-desc">Warm up with the basics</span>
+          </button>
+          <button class="choice-card" data-difficulty="medium">
+            <span class="choice-title">Medium</span>
+            <span class="choice-desc">A fair everyday challenge</span>
+          </button>
+          <button class="choice-card" data-difficulty="hard">
+            <span class="choice-title">Hard</span>
+            <span class="choice-desc">Only for the confident</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- SCREEN 3: Question type selection -->
+      <section class="screen narrow" id="screen-type" data-screen="type">
+        <div class="step-header">
+          <span class="step-eyebrow" id="type-category-label">Category · Difficulty</span>
+          <h2>Choose a question type</h2>
+        </div>
+        <div class="choice-list" id="type-list">
+          <button class="choice-card" data-type="multiple">
+            <span class="choice-title">Multiple Choice</span>
+            <span class="choice-desc">Pick the right answer from 4 options</span>
+          </button>
+          <button class="choice-card" data-type="boolean">
+            <span class="choice-title">True or False</span>
+            <span class="choice-desc">Quick calls, no options to weigh</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- SCREEN 4: Quiz -->
+      <section class="screen narrow" id="screen-quiz" data-screen="quiz">
+        <div class="quiz-topbar">
+          <div class="quiz-progress">
+            <span id="quiz-progress-label">Question 1 of 10</span>
+            <div class="progress-track"><div class="progress-fill" id="quiz-progress-fill"></div></div>
+          </div>
+          <div class="timer-wrap" aria-live="off">
+            <svg class="timer-ring" width="44" height="44" viewBox="0 0 44 44">
+              <circle class="timer-ring-bg" cx="22" cy="22" r="19"></circle>
+              <circle class="timer-ring-fg" id="timer-ring-fg" cx="22" cy="22" r="19"></circle>
+            </svg>
+            <span class="timer-value" id="timer-value">20</span>
+          </div>
+        </div>
+
+        <div class="quiz-card">
+          <p class="quiz-source-tag" id="quiz-source-tag" hidden>Offline sample question</p>
+          <h2 class="quiz-question" id="quiz-question">Loading question…</h2>
+          <div class="quiz-options" id="quiz-options"></div>
+        </div>
+
+        <div class="learn-more" id="learn-more" hidden>
+          <div class="learn-more-head">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 17v-5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="8.3" r="0.9" fill="currentColor"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/></svg>
+            <span>Learn more</span>
+          </div>
+          <div class="learn-more-body" id="learn-more-body"></div>
+        </div>
+
+        <button class="btn btn-primary btn-block" id="next-question-btn" hidden>Next Question</button>
+      </section>
+
+      <!-- SCREEN 5: Loading -->
+      <section class="screen narrow" id="screen-loading" data-screen="loading">
+        <div class="loading-wrap">
+          <div class="spinner" aria-hidden="true"></div>
+          <p id="loading-text">Fetching your quiz…</p>
+        </div>
+      </section>
+
+      <!-- SCREEN 6: Results -->
+      <section class="screen narrow" id="screen-results" data-screen="results">
+        <div class="results-head">
+          <div class="score-ring-wrap">
+            <svg class="score-ring" width="140" height="140" viewBox="0 0 140 140">
+              <circle class="score-ring-bg" cx="70" cy="70" r="60"></circle>
+              <circle class="score-ring-fg" id="score-ring-fg" cx="70" cy="70" r="60"></circle>
+            </svg>
+            <div class="score-ring-label">
+              <span id="score-percent">0%</span>
+              <small>score</small>
+            </div>
+          </div>
+          <h2 id="results-title">Nice work!</h2>
+          <p id="results-sub" class="results-sub">You finished the quiz.</p>
+        </div>
+
+        <div class="results-stats">
+          <div class="stat-card">
+            <span class="stat-value stat-correct" id="stat-correct">0</span>
+            <span class="stat-label">Correct</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value stat-wrong" id="stat-wrong">0</span>
+            <span class="stat-label">Incorrect</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-value" id="stat-time">0:00</span>
+            <span class="stat-label">Time</span>
+          </div>
+        </div>
+
+        <div class="results-actions">
+          <button class="btn btn-primary btn-block" id="retake-btn">Retake This Quiz</button>
+          <button class="btn btn-secondary btn-block" id="new-quiz-btn">Try a New Quiz</button>
+        </div>
+      </section>
+
+      <!-- SCREEN 7: History -->
+      <section class="screen narrow" id="screen-history" data-screen="history">
+        <div class="step-header">
+          <span class="step-eyebrow">Your progress</span>
+          <h2>Quiz History</h2>
+        </div>
+
+        <div class="history-list" id="history-list"></div>
+
+        <p class="empty-state" id="history-empty" hidden>
+          No quizzes taken yet. Your results will show up here after you finish one — saved right on this device.
+        </p>
+
+        <button class="ghost-link ghost-link-danger" id="clear-history-btn" type="button" hidden>
+          Clear history
+        </button>
+      </section>
+
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <p>Project by Buchi Diamond</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <div id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="scripts/app.js"></script>
+</body>
+
+</html>

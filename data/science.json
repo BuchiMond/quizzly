@@ -1,0 +1,25 @@
+{
+  "category": "Science",
+  "categoryId": 17,
+  "icon": "🔬",
+  "questions": [
+    { "id": "sci-e-mc-1", "difficulty": "easy", "type": "multiple", "question": "What planet is known as the Red Planet?", "options": ["Venus", "Mars", "Jupiter", "Saturn"], "answer": "Mars" },
+    { "id": "sci-e-mc-2", "difficulty": "easy", "type": "multiple", "question": "What gas do plants absorb from the air to make food?", "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"], "answer": "Carbon dioxide" },
+    { "id": "sci-e-mc-3", "difficulty": "easy", "type": "multiple", "question": "How many bones are in the adult human body?", "options": ["186", "206", "226", "246"], "answer": "206" },
+    { "id": "sci-e-mc-4", "difficulty": "easy", "type": "multiple", "question": "What is the boiling point of water at sea level in Celsius?", "options": ["90°C", "100°C", "110°C", "120°C"], "answer": "100°C" },
+    { "id": "sci-e-tf-1", "difficulty": "easy", "type": "boolean", "question": "The sun is a star.", "answer": "True" },
+    { "id": "sci-e-tf-2", "difficulty": "easy", "type": "boolean", "question": "Humans can breathe underwater without any equipment.", "answer": "False" },
+    { "id": "sci-m-mc-1", "difficulty": "medium", "type": "multiple", "question": "What is the powerhouse of the cell?", "options": ["Nucleus", "Ribosome", "Mitochondria", "Golgi apparatus"], "answer": "Mitochondria" },
+    { "id": "sci-m-mc-2", "difficulty": "medium", "type": "multiple", "question": "Which element has the chemical symbol 'Fe'?", "options": ["Fluorine", "Iron", "Francium", "Lead"], "answer": "Iron" },
+    { "id": "sci-m-mc-3", "difficulty": "medium", "type": "multiple", "question": "What force keeps planets in orbit around the sun?", "options": ["Magnetism", "Gravity", "Friction", "Nuclear force"], "answer": "Gravity" },
+    { "id": "sci-m-mc-4", "difficulty": "medium", "type": "multiple", "question": "What is the study of earthquakes called?", "options": ["Seismology", "Geology", "Meteorology", "Volcanology"], "answer": "Seismology" },
+    { "id": "sci-m-tf-1", "difficulty": "medium", "type": "boolean", "question": "DNA stands for Deoxyribonucleic Acid.", "answer": "True" },
+    { "id": "sci-m-tf-2", "difficulty": "medium", "type": "boolean", "question": "Sound travels faster than light.", "answer": "False" },
+    { "id": "sci-h-mc-1", "difficulty": "hard", "type": "multiple", "question": "What particle is responsible for giving other particles mass, confirmed at CERN in 2012?", "options": ["Neutrino", "Higgs boson", "Quark", "Photon"], "answer": "Higgs boson" },
+    { "id": "sci-h-mc-2", "difficulty": "hard", "type": "multiple", "question": "What is the term for an organism's complete set of genetic material?", "options": ["Phenotype", "Genome", "Chromosome", "Allele"], "answer": "Genome" },
+    { "id": "sci-h-mc-3", "difficulty": "hard", "type": "multiple", "question": "Which scientist proposed the theory of general relativity?", "options": ["Isaac Newton", "Niels Bohr", "Albert Einstein", "Max Planck"], "answer": "Albert Einstein" },
+    { "id": "sci-h-mc-4", "difficulty": "hard", "type": "multiple", "question": "What is the name of the process by which stars produce energy?", "options": ["Nuclear fission", "Nuclear fusion", "Combustion", "Radioactive decay"], "answer": "Nuclear fusion" },
+    { "id": "sci-h-tf-1", "difficulty": "hard", "type": "boolean", "question": "Neutron stars can be more massive than the sun while being only city-sized.", "answer": "True" },
+    { "id": "sci-h-tf-2", "difficulty": "hard", "type": "boolean", "question": "An electron has more mass than a proton.", "answer": "False" }
+  ]
+}

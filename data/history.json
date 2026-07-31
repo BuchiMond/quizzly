@@ -1,0 +1,25 @@
+{
+  "category": "History",
+  "categoryId": 23,
+  "icon": "🏛️",
+  "questions": [
+    { "id": "his-e-mc-1", "difficulty": "easy", "type": "multiple", "question": "Who was the first President of the United States?", "options": ["Thomas Jefferson", "George Washington", "John Adams", "Abraham Lincoln"], "answer": "George Washington" },
+    { "id": "his-e-mc-2", "difficulty": "easy", "type": "multiple", "question": "In which country were the ancient pyramids of Giza built?", "options": ["Mexico", "Egypt", "Greece", "China"], "answer": "Egypt" },
+    { "id": "his-e-mc-3", "difficulty": "easy", "type": "multiple", "question": "Which ship famously sank after hitting an iceberg in 1912?", "options": ["Titanic", "Britannic", "Lusitania", "Olympic"], "answer": "Titanic" },
+    { "id": "his-e-mc-4", "difficulty": "easy", "type": "multiple", "question": "The Great Wall is located in which country?", "options": ["Japan", "China", "India", "Mongolia"], "answer": "China" },
+    { "id": "his-e-tf-1", "difficulty": "easy", "type": "boolean", "question": "World War II ended in 1945.", "answer": "True" },
+    { "id": "his-e-tf-2", "difficulty": "easy", "type": "boolean", "question": "The Roman Empire was located in South America.", "answer": "False" },
+    { "id": "his-m-mc-1", "difficulty": "medium", "type": "multiple", "question": "Which empire was ruled by Genghis Khan?", "options": ["Ottoman Empire", "Mongol Empire", "Persian Empire", "Roman Empire"], "answer": "Mongol Empire" },
+    { "id": "his-m-mc-2", "difficulty": "medium", "type": "multiple", "question": "The French Revolution began in which year?", "options": ["1776", "1789", "1804", "1815"], "answer": "1789" },
+    { "id": "his-m-mc-3", "difficulty": "medium", "type": "multiple", "question": "Who wrote the Declaration of Independence?", "options": ["Benjamin Franklin", "Thomas Jefferson", "James Madison", "Alexander Hamilton"], "answer": "Thomas Jefferson" },
+    { "id": "his-m-mc-4", "difficulty": "medium", "type": "multiple", "question": "The Berlin Wall fell in which year?", "options": ["1985", "1987", "1989", "1991"], "answer": "1989" },
+    { "id": "his-m-tf-1", "difficulty": "medium", "type": "boolean", "question": "The Renaissance began in Italy.", "answer": "True" },
+    { "id": "his-m-tf-2", "difficulty": "medium", "type": "boolean", "question": "Napoleon Bonaparte was born in England.", "answer": "False" },
+    { "id": "his-h-mc-1", "difficulty": "hard", "type": "multiple", "question": "Which treaty officially ended World War I?", "options": ["Treaty of Versailles", "Treaty of Paris", "Treaty of Vienna", "Treaty of Ghent"], "answer": "Treaty of Versailles" },
+    { "id": "his-h-mc-2", "difficulty": "hard", "type": "multiple", "question": "Who was the Byzantine Emperor when Constantinople fell in 1453?", "options": ["Constantine XI", "Justinian I", "Basil II", "Michael VIII"], "answer": "Constantine XI" },
+    { "id": "his-h-mc-3", "difficulty": "hard", "type": "multiple", "question": "The Peace of Westphalia in 1648 ended which conflict?", "options": ["Hundred Years' War", "Thirty Years' War", "War of the Roses", "Napoleonic Wars"], "answer": "Thirty Years' War" },
+    { "id": "his-h-mc-4", "difficulty": "hard", "type": "multiple", "question": "Which dynasty unified China in 221 BCE?", "options": ["Han Dynasty", "Tang Dynasty", "Qin Dynasty", "Ming Dynasty"], "answer": "Qin Dynasty" },
+    { "id": "his-h-tf-1", "difficulty": "hard", "type": "boolean", "question": "The Magna Carta was signed in 1215.", "answer": "True" },
+    { "id": "his-h-tf-2", "difficulty": "hard", "type": "boolean", "question": "The Aztec Empire was located in what is now modern-day Peru.", "answer": "False" }
+  ]
+}

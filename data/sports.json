@@ -1,0 +1,25 @@
+{
+  "category": "Sports",
+  "categoryId": 21,
+  "icon": "⚽",
+  "questions": [
+    { "id": "spo-e-mc-1", "difficulty": "easy", "type": "multiple", "question": "How many players are on a standard soccer team on the field?", "options": ["9", "10", "11", "12"], "answer": "11" },
+    { "id": "spo-e-mc-2", "difficulty": "easy", "type": "multiple", "question": "In which sport would you perform a slam dunk?", "options": ["Volleyball", "Basketball", "Tennis", "Badminton"], "answer": "Basketball" },
+    { "id": "spo-e-mc-3", "difficulty": "easy", "type": "multiple", "question": "How often are the Summer Olympic Games held?", "options": ["Every 2 years", "Every 3 years", "Every 4 years", "Every 5 years"], "answer": "Every 4 years" },
+    { "id": "spo-e-mc-4", "difficulty": "easy", "type": "multiple", "question": "What sport uses a shuttlecock?", "options": ["Tennis", "Squash", "Badminton", "Table tennis"], "answer": "Badminton" },
+    { "id": "spo-e-tf-1", "difficulty": "easy", "type": "boolean", "question": "A marathon is approximately 42 kilometers long.", "answer": "True" },
+    { "id": "spo-e-tf-2", "difficulty": "easy", "type": "boolean", "question": "A hat-trick in soccer means scoring one goal in a match.", "answer": "False" },
+    { "id": "spo-m-mc-1", "difficulty": "medium", "type": "multiple", "question": "Which country has won the most FIFA World Cup titles?", "options": ["Germany", "Argentina", "Brazil", "Italy"], "answer": "Brazil" },
+    { "id": "spo-m-mc-2", "difficulty": "medium", "type": "multiple", "question": "In tennis, what is a score of zero called?", "options": ["Love", "Deuce", "Ace", "Fault"], "answer": "Love" },
+    { "id": "spo-m-mc-3", "difficulty": "medium", "type": "multiple", "question": "How many rings are on the Olympic flag?", "options": ["4", "5", "6", "7"], "answer": "5" },
+    { "id": "spo-m-mc-4", "difficulty": "medium", "type": "multiple", "question": "Which country is credited with inventing table tennis?", "options": ["China", "Japan", "England", "United States"], "answer": "England" },
+    { "id": "spo-m-tf-1", "difficulty": "medium", "type": "boolean", "question": "In golf, a lower score is better.", "answer": "True" },
+    { "id": "spo-m-tf-2", "difficulty": "medium", "type": "boolean", "question": "An NBA basketball game has five quarters.", "answer": "False" },
+    { "id": "spo-h-mc-1", "difficulty": "hard", "type": "multiple", "question": "Which cyclist won the Tour de France a record seven consecutive times before being stripped of the titles?", "options": ["Miguel Indurain", "Lance Armstrong", "Eddy Merckx", "Chris Froome"], "answer": "Lance Armstrong" },
+    { "id": "spo-h-mc-2", "difficulty": "hard", "type": "multiple", "question": "In which year were the first modern Olympic Games held?", "options": ["1886", "1896", "1900", "1912"], "answer": "1896" },
+    { "id": "spo-h-mc-3", "difficulty": "hard", "type": "multiple", "question": "Which country hosted the first FIFA World Cup in 1930?", "options": ["Brazil", "Italy", "Uruguay", "France"], "answer": "Uruguay" },
+    { "id": "spo-h-mc-4", "difficulty": "hard", "type": "multiple", "question": "What term describes a chess-like strategy match in cricket where a team bats twice, called?", "options": ["A Test match", "An ODI", "A T20", "A friendly"], "answer": "A Test match" },
+    { "id": "spo-h-tf-1", "difficulty": "hard", "type": "boolean", "question": "The Ryder Cup is a golf competition between teams from Europe and the United States.", "answer": "True" },
+    { "id": "spo-h-tf-2", "difficulty": "hard", "type": "boolean", "question": "In fencing, the three weapons used are foil, épée, and javelin.", "answer": "False" }
+  ]
+}
